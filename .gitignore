@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Compiled binaries (in case of any C/C++ experiments)
+*.exe
+*.o
+*.out
+
+# Datasets: the real dbPTM files and generated data are large and are
+# re-created by scripts, so they stay out of git. A small sample is kept.
+data/*
+!data/sample_ptm.tsv
+!data/README.md
+
+# Raw benchmark log (the CSV results ARE committed)
+benchmarks/results/run_log.txt
