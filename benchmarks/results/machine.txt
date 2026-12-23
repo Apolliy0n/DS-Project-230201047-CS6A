@@ -1,0 +1,7 @@
+os: Windows 10
+machine: AMD64
+processor: Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+cpu_count: 12
+python: 3.11.9
+dataset: data/dbPTM (1615054 sites)
+mixed_ops: 10000
